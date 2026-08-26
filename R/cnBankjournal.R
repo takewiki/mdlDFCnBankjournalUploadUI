@@ -68,9 +68,11 @@ cnBankjournalUI_left <- function() {
 cnBankjournalUI_right <- function() {
   res <- tagList(
 
-    tsui::mdl_dateRange(id ='text_cnBankjournal_daterange',label = '过账日期' ),
+    # tsui::mdl_dateRange(id ='text_cnBankjournal_daterange',label = '过账日期' ),
 
-    shiny::actionButton(inputId = 'btn_cnBankjournal_view',label = '按日期查询'),
+    tsui::mdl_text2(id ='text_cnBankjournal_FPettyCashNumber',label = '小额现金编号' ),
+
+    shiny::actionButton(inputId = 'btn_cnBankjournal_view',label = '按编号查询'),
 
     tsui::mdl_download_button(id = 'dl_cnBankjournal',label = '下载查询记录到EXCEL'),
 
